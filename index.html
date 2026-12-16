@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nodo Eco | Reunión de hoy</title>
+<style>
+:root{--ink:#17243a;--muted:#64748b;--green:#2457a6;--mint:#e2ecfb;--paper:#f4f7fc;--line:#dbe3ef;--gold:#6d8fd1;--blue:#eaf1fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 "Segoe UI",Arial,sans-serif}
+header{background:linear-gradient(125deg,#14284b,#2457a6);color:white;padding:54px max(7vw,24px) 46px}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:#c8d9f5;font-weight:700}
+h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1;margin:16px 0}
+header p{max-width:800px;color:#e5edfb;font-size:1.15rem}
+.pill{display:inline-block;background:var(--mint);color:#234d91;padding:5px 10px;border-radius:20px;font-size:.82rem;font-weight:700;margin:4px}
+nav{position:sticky;top:0;background:#ffffffed;border-bottom:1px solid var(--line);z-index:5;padding:10px max(4vw,16px);display:flex;gap:8px;overflow:auto}
+nav a{white-space:nowrap;text-decoration:none;color:var(--green);font-size:.88rem;font-weight:650;padding:7px 11px;border-radius:20px}
+nav a:hover{background:var(--mint)}
+main{max-width:1080px;margin:32px auto;padding:0 22px 70px}
+section{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,38px);margin:22px 0;box-shadow:0 8px 24px #173b2710;scroll-margin-top:75px}
+.kicker{color:var(--green);font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}
+h2{font-size:clamp(1.65rem,3vw,2.3rem);line-height:1.15;margin:8px 0 16px}
+h3{margin:0 0 8px;font-size:1.08rem}.lead{font-size:1.18rem;color:#35445f;max-width:900px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:20px}
+.card{background:#f7f9fd;border:1px solid var(--line);border-radius:13px;padding:18px}.card p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.say{background:#edf3fc;border:1px solid #d5e2f5;padding:18px 20px;border-radius:12px;font-size:1.06rem;margin:18px 0}
+.callout{border-left:4px solid var(--gold);background:#f2f6fd;padding:17px 20px;border-radius:0 12px 12px 0;margin:20px 0}
+.small{font-size:.9rem;color:var(--muted)}ul{padding-left:22px}li{margin:8px 0}
+.flowbox{margin:24px 0;padding:22px;background:linear-gradient(180deg,#f8faff,#eef3fb);border:1px solid #cfdaed;border-radius:16px}
+.flowtitle{text-align:center;margin-bottom:16px}.flow{max-width:850px;margin:auto;display:grid;gap:10px}
+.node{background:white;border:1px solid #cbd8ec;border-radius:12px;padding:15px 18px;text-align:center}
+.node b{display:block;color:#203f75}.node small{display:block;color:var(--muted);margin-top:3px}
+.node.main{background:#e8f0fc;border:2px solid #7f9fd5}.node.human{background:#f2f6fd;border:2px solid #6d8fd1}
+.arrow{text-align:center;color:#456eae;font-size:1.35rem;font-weight:800;line-height:1}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lane{border:1px dashed #b9c9e3;border-radius:12px;padding:12px;background:#ffffffc7}
+.lane h3{text-align:center;color:var(--green);font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}
+.lane .node{margin:8px 0;padding:13px}
+.bottomline{font-size:.84rem;color:var(--muted);margin:12px 0 0}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;color:#31558f;background:#e6eefb;border-radius:20px;padding:5px 9px}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.role{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fbfcfb}
+.role h3{color:var(--green)}.role p{margin:5px 0 0;color:var(--muted);font-size:.92rem}
+footer{text-align:center;color:var(--muted);padding:20px}
+@media(max-width:650px){.columns{grid-template-columns:1fr}}
+@media print{nav{display:none}body{background:white}section{box-shadow:none;break-inside:avoid}header{print-color-adjust:exact;-webkit-print-color-adjust:exact}main{max-width:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">Reunión de presentación · 2 de diciembre de 2026</div>
+ <h1>Nodo Eco</h1>
+ <p>Una arquitectura para coordinar agentes especializados, dar continuidad al trabajo y producir resultados trazables, verificables y supervisados por personas.</p>
+ <span class="pill">Visión</span><span class="pill">Arquitectura</span><span class="pill">Calidad</span><span class="pill">Colaboración</span>
+</header>
+<nav>
+ <a href="#objetivo">Objetivo</a><a href="#propuesta">Propuesta</a><a href="#arquitectura">Arquitectura</a><a href="#agentes">Agentes</a><a href="#diferencial">Diferencial</a><a href="#estado">Estado real</a><a href="#colaborar">Colaboración</a><a href="#cierre">Próximo paso</a>
+</nav>
+<main>
+<section id="objetivo">
+ <div class="kicker">01 · Apertura</div><h2>Qué queremos lograr hoy</h2>
+ <p class="lead">Presentar la visión de Nodo Eco, explicar el valor de su arquitectura y explorar si hay interés y complementariedad para colaborar.</p>
+ <div class="say"><b>Propuesta para abrir:</b><br>“Quiero compartirles Nodo Eco: una arquitectura de trabajo con IA que no se limita a conversar con un modelo. Estoy construyendo una plataforma que organiza agentes con responsabilidades especializadas, continuidad de contexto, controles de calidad y supervisión humana. Me interesa mostrarles la idea y conocer qué mirada y capacidades podrían aportar.”</div>
+ <div class="callout"><b>Objetivo de la reunión:</b> generar comprensión e interés. No es necesario cerrar hoy cargos, porcentajes, compromisos ni decisiones técnicas definitivas.</div>
+</section>
+
+<section id="propuesta">
+ <div class="kicker">02 · La propuesta</div><h2>De tareas aisladas a un ecosistema coordinado</h2>
+ <p class="lead">Nodo Eco busca convertir capacidades de IA en un sistema de trabajo organizado: cada agente tiene una función, un alcance y una responsabilidad; los resultados se revisan y dejan evidencia.</p>
+ <div class="grid">
+  <div class="card"><h3>Continuidad</h3><p>Recuperar contexto, decisiones, avances y pendientes sin depender de una única conversación.</p></div>
+  <div class="card"><h3>Especialización</h3><p>Separar responsabilidades por dominio y por proyecto, evitando que todos los agentes hagan de todo.</p></div>
+  <div class="card"><h3>Calidad y trazabilidad</h3><p>Conectar objetivos, requerimientos, decisiones, validaciones y evidencias.</p></div>
+  <div class="card"><h3>Control humano</h3><p>Definir límites, permisos y puntos de aprobación según el riesgo de cada acción.</p></div>
+ </div>
+</section>
+
+<section id="arquitectura">
+ <div class="kicker">03 · Arquitectura</div><h2>Una plataforma, distintos proyectos</h2>
+ <p class="lead">Nodo Eco es la plataforma y el núcleo común. Los productos y proyectos que utiliza no forman parte del core: mantienen su propio contexto, agentes y coordinación cuando corresponde.</p>
+ <div class="grid">
+  <div class="card"><h3>Nodo Eco · Plataforma</h3><p>Core, coordinación central, gobierno de límites, arquitectura, evolución técnica, calidad de plataforma y memoria común controlada.</p></div>
+  <div class="card"><h3>Raíz Laura · Proyectos</h3><p>Espacio de productos y proyectos: Nodo Test, Nodo Web, Nodo Portfolio, Hunter, Ariel y otros que se incorporen.</p></div>
+ </div>
+ <div class="flowbox">
+  <div class="flowtitle"><span class="tag">Vista conceptual</span><h3 style="margin:8px 0">Relación entre plataforma y proyectos</h3><p class="small">Separación lógica de responsabilidades; las rutas físicas finales deben confirmarse en el entorno.</p></div>
+  <div class="flow">
+   <div class="node main"><b>Laura · dirección y decisión final</b><small>Define prioridades, aprueba decisiones relevantes y conserva la autoridad sobre el sistema.</small></div>
+   <div class="arrow">↓</div>
+   <div class="node main"><b>NODO-Control · coordinación de la plataforma</b><small>Punto de entrada y orquestación central; no se delega esta función en Sam.</small></div>
+   <div class="arrow">↓</div>
+   <div class="columns">
+    <div class="lane"><h3>Plataforma Nodo Eco</h3>
+     <div class="node"><b>Nodo-Core</b><small>Integridad, mantenimiento y evolución del núcleo.</small></div>
+     <div class="node"><b>Nodo-Proyectos</b><small>Mapa, separación y límites entre proyectos.</small></div>
+     <div class="node"><b>Especialistas</b><small>Arquitecto · TLDesarrollo · BA/QA Plataforma · Guardian.</small></div>
+    </div>
+    <div class="lane"><h3>Productos / proyectos</h3>
+     <div class="node"><b>Nodo Test</b><small>Producto con su propia coordinación, BA y QA.</small></div>
+     <div class="node"><b>Nodo Web · Portfolio</b><small>Proyectos con contexto y agentes propios según necesidad.</small></div>
+     <div class="node"><b>Hunter · Ariel</b><small>Iniciativas específicas; no son agentes del core.</small></div>
+    </div>
+   </div>
+   <div class="arrow">↓</div>
+   <div class="node human"><b>Foro técnico compartido · propuesta de colaboración</b><small>Los especialistas aportan análisis, evidencia, riesgos y alternativas. Los asuntos urgentes se elevan inmediatamente; los demás se consolidan en reportes periódicos. Laura define prioridades y decisiones.</small></div>
+  </div>
+  <p class="bottomline">El foro compartido es un requisito de diseño a evaluar: todavía debe comprobarse cómo implementarlo de forma persistente en OpenCode sin mezclar contextos ni generar consumo innecesario.</p>
+ </div>
+</section>
+
+<section id="agentes">
+ <div class="kicker">04 · Responsabilidades</div><h2>Agentes con funciones y límites definidos</h2>
+ <div class="roles">
+  <div class="role"><h3>NODO-Control</h3><p>Orquestador central independiente. Recibe solicitudes, coordina y deriva. No reemplaza la decisión de Laura.</p></div>
+  <div class="role"><h3>Nodo-Core</h3><p>Responsable de mantener, proteger y escalar el núcleo de la plataforma.</p></div>
+  <div class="role"><h3>Nodo-Proyectos</h3><p>Conserva el mapa de proyectos, sus límites, dependencias y separación de contextos.</p></div>
+  <div class="role"><h3>Arquitecto</h3><p>Liderazgo científico-técnico en IA/IT: arquitectura, investigación, riesgos, escalabilidad y propuestas de evolución.</p></div>
+  <div class="role"><h3>TLDesarrollo</h3><p>Liderazgo técnico de desarrollo y evolución: investiga tecnologías, evalúa alternativas y propone mejoras.</p></div>
+  <div class="role"><h3>BA/QA de plataforma</h3><p>Perfil combinado de análisis y arquitectura de calidad para Nodo Eco. La denominación y el alcance fino del perfil se formalizarán antes de instalarlo.</p></div>
+  <div class="role"><h3>Guardian</h3><p>Revisión de seguridad, riesgos, integridad y cumplimiento de límites. Su capacidad real de bloquear acciones debe probarse técnicamente.</p></div>
+  <div class="role"><h3>Sam</h3><p>Agente de ejecución o apoyo en tareas expresamente asignadas; no es el orquestador central. Sus permisos efectivos requieren auditoría.</p></div>
+ </div>
+ <div class="callout"><b>Separación importante:</b> BA y QA de Nodo Test pertenecen al producto Nodo Test. No se mezclan con el perfil BA/QA que valida la plataforma Nodo Eco.</div>
+</section>
+
+<section id="diferencial">
+ <div class="kicker">05 · Forma de trabajo</div><h2>Investigación, discusión y evidencia</h2>
+ <ul>
+  <li>Arquitecto y TLDesarrollo investigan de forma continua avances de IA/IT, arquitectura, escalabilidad y mejoras posibles.</li>
+  <li>BA identifica oportunidades de negocio y plantea propuestas con fundamento.</li>
+  <li>QA analiza cobertura, complejidad, criterios y evidencia; valida que las propuestas sean comprobables.</li>
+  <li>Cada especialista identifica y comunica riesgos dentro de su dominio.</li>
+  <li>Los hallazgos críticos o urgentes se elevan en el momento; el resto se consolida en reportes diarios.</li>
+  <li>El foro técnico permite que otros especialistas cuestionen, complementen o propongan alternativas desde su competencia.</li>
+  <li>Laura conserva la decisión final sobre prioridades, aceptación y cambios relevantes.</li>
+ </ul>
+ <div class="say"><b>Idea central:</b> “No se trata de tener muchos agentes trabajando en paralelo sin coordinación. Se trata de construir conocimiento compartido, contrastar propuestas y tomar decisiones con evidencia.”</div>
+</section>
+
+<section id="estado">
+ <div class="kicker">06 · Transparencia</div><h2>Estado real: qué es visión y qué está comprobado</h2>
+ <p class="lead">La arquitectura descrita es el diseño objetivo. No debe confundirse con una implementación terminada ni con permisos ya verificados.</p>
+ <div class="grid">
+  <div class="card"><h3>Definición conceptual</h3><p>Separación plataforma/proyectos, roles principales, autoridad de Laura y colaboración especializada.</p><span class="pill">Definido en diseño</span></div>
+  <div class="card"><h3>Perfiles y archivos</h3><p>Hay perfiles existentes, borradores y material histórico que deben inventariarse antes de decidir qué queda activo.</p><span class="pill">Inventario pendiente</span></div>
+  <div class="card"><h3>Permisos y Guardian</h3><p>Hay indicios históricos de permisos demasiado amplios. No se afirma que la restricción de Sam esté aplicada efectivamente.</p><span class="pill">Auditoría pendiente</span></div>
+  <div class="card"><h3>Engram y memoria</h3><p>Hay que verificar rutas, fuentes de contexto, sincronización, recuperación y límites por proyecto.</p><span class="pill">Auditoría pendiente</span></div>
+ </div>
+ <div class="callout"><b>Mensaje honesto para la reunión:</b> “La arquitectura y los criterios están definidos a nivel de diseño. Estamos ordenando y verificando la implementación, especialmente la separación de contextos, los permisos y la memoria. Prefiero mostrar con claridad qué está probado y qué está en construcción.”</div>
+</section>
+
+<section id="colaborar">
+ <div class="kicker">07 · Invitación</div><h2>Cómo podrían aportar</h2>
+ <p class="lead">Primero conocer experiencia, intereses y disponibilidad. Después definir una contribución pequeña, concreta y verificable.</p>
+ <div class="grid">
+  <div class="card"><h3>Arquitectura e investigación</h3><p>Evaluación de diseños, alternativas técnicas, riesgos y escalabilidad.</p></div>
+  <div class="card"><h3>Desarrollo e integración</h3><p>Construcción, herramientas, automatización e infraestructura.</p></div>
+  <div class="card"><h3>Calidad y validación</h3><p>Pruebas, trazabilidad, criterios de aceptación y evidencia.</p></div>
+  <div class="card"><h3>Producto y negocio</h3><p>Casos de uso, oportunidades, usuarios y priorización.</p></div>
+ </div>
+ <div class="say"><b>Cómo plantearlo:</b><br>“Me interesa que conozcan la propuesta y ver si encontramos complementariedad. No quiero asignar roles de antemano: primero quiero entender qué les interesa, qué pueden aportar y qué disponibilidad tienen.”</div>
+</section>
+
+<section id="cierre">
+ <div class="kicker">08 · Cierre</div><h2>Salir con un próximo paso posible</h2>
+ <ul>
+  <li>¿Qué parte de Nodo Eco les resultó más interesante?</li>
+  <li>¿Qué oportunidad o riesgo ven desde su experiencia?</li>
+  <li>¿Qué les gustaría explorar o probar?</li>
+  <li>¿Podemos acordar una primera actividad acotada, con responsable y resultado esperado?</li>
+ </ul>
+ <div class="say"><b>Cierre sugerido:</b><br>“No espero que hoy tengamos todas las respuestas. Me gustaría que, si vemos que hay complementariedad, elijamos una primera actividad concreta y evaluemos cómo trabajamos juntos.”</div>
+ <p class="small">Documento de apoyo para la reunión. No constituye una especificación técnica ni una declaración de que todos los componentes estén instalados.</p>
+</section>
+</main>
+<footer>Nodo Eco · Guía de reunión · Versión ajustada · 2 de diciembre de 2026</footer>
+</body>
+</html>
